@@ -1,0 +1,19 @@
+export const NOTIFICATIONS_HISTORY_STORE = Symbol(
+  'NOTIFICATIONS_HISTORY_STORE',
+);
+export const SMS_ALERT_PROVIDER = Symbol('SMS_ALERT_PROVIDER');
+export const EMAIL_RECEIPT_PROVIDER = Symbol('EMAIL_RECEIPT_PROVIDER');
+export const NOTIFICATIONS_CLOCK = Symbol('NOTIFICATIONS_CLOCK');
+export const PRE_EXPIRY_TIMER_ADAPTER = Symbol('PRE_EXPIRY_TIMER_ADAPTER');
+
+export const BENCHMARK_BOOKING_FEE_THB = 30;
+export const PRE_EXPIRY_LEAD_MS = 15 * 60 * 1000;
+export const PAYMENT_METHOD_PROMPTPAY = 'Thai QR PromptPay';
+
+export const DEFAULT_HISTORY_PAGE = 1;
+export const DEFAULT_HISTORY_PAGE_SIZE = 20;
+export const MAX_HISTORY_PAGE_SIZE = 100;
+export const DEFAULT_NOTIFICATIONS_LIMIT = 20;
+export const MAX_NOTIFICATIONS_LIMIT = 100;
+
+export type NotificationsClock = () => number;
